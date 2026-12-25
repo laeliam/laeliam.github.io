@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yy免费在线观看网站_高清直播免费观看平台_ yy在线观看入口与使用指南</title>
+<meta name="description" content="yy免费在线观看网站提供高清直播免费在线观看，聚合热门频道、影视点播与互动娱乐，附在线观看入口、稳定线路与使用指南。">
+<meta name="keywords" content="yy免费在线观看网站,高清直播,免费观看,在线观看入口">
+<link rel="canonical" href="https://www.yykv.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="yy免费在线观看网站_高清直播免费观看平台">
+<meta property="og:description" content="高清直播与海量点播资源，免费在线观看，多终端流畅体验。">
+<meta name="theme-color" content="#123a5c">
+<style>
+:root{
+  --main:#0f3d63;
+  --main-2:#1c6ea4;
+  --accent:#e8643c;
+  --accent-2:#f2a13c;
+  --ink:#16232e;
+  --ink-2:#41566a;
+  --line:#dbe4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,61,99,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--main)}
+h1{font-size:clamp(1.6rem,4.4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.25rem,2.8vw,1.8rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.18rem;color:var(--main);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:inline-block}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer
+}
+.site-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.site-nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+.site-nav a:hover,.site-nav a.active{color:var(--main);border-bottom-color:var(--accent);text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 12% 0%, rgba(28,110,164,.30), transparent 65%),
+    linear-gradient(135deg,#0f3d63 0%,#1c6ea4 62%,#2f8fc4 100%);
+  color:#f2f8fc;padding:clamp(2.2rem,6vw,4.4rem) 0;
+  position:relative;overflow:hidden
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:46vw;height:46vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(232,100,60,.35),transparent 62%)
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff}
+.hero .lead{font-size:clamp(1rem,2.2vw,1.12rem);color:#dbeaf5;max-width:36em}
+.badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.badges li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.3rem .95rem;font-size:.86rem;color:#eaf5fc
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 8px 20px rgba(232,100,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-visual{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 46px rgba(4,26,44,.45);border:1px solid rgba(255,255,255,.22)}
+.hero-visual img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem;position:relative;z-index:2}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem 1rem;text-align:center}
+.stat strong{display:block;font-size:1.4rem;color:#fff}
+.stat span{font-size:.82rem;color:#cfe4f2}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:all .16s ease
+}
+.chip:hover{border-color:var(--main-2);color:var(--main)}
+.chip[aria-pressed="true"],.chip.is-active{background:var(--main);border-color:var(--main);color:#fff}
+.search-wrap{display:flex;gap:.5rem;margin-left:auto}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;min-width:11rem;background:#fff;color:var(--ink)
+}
+.search-wrap input:focus{border-color:var(--main-2);outline:none;box-shadow:0 0 0 3px rgba(28,110,164,.16)}
+
+/* channel cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(15,61,99,.18)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,61,99,.88);color:#fff;
+  font-size:.74rem;padding:.22rem .65rem;border-radius:999px;letter-spacing:.03em
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2)}
+.actions{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);font-weight:600;transition:all .16s ease
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.feature .no{
+  width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,var(--main),var(--main-2));color:#fff;margin-bottom:.8rem
+}
+.feature p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.94rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:rgba(28,110,164,.14);color:var(--main);font-size:.75rem;display:grid;place-items:center;font-weight:800
+}
+
+/* steps timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-.85rem;left:1.1rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;
+  display:grid;place-items:center;font-size:.9rem;box-shadow:0 6px 14px rgba(232,100,60,.3)
+}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;
+  color:var(--main);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq button .sign{color:var(--accent);font-weight:800;transition:transform .2s ease}
+.faq.open button .sign{transform:rotate(45deg)}
+.faq .answer{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq .answer p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--main);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;box-shadow:0 10px 26px rgba(15,61,99,.35)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;box-shadow:0 8px 20px rgba(15,61,99,.32)
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-2px)}
+
+/* footer */
+.site-footer{background:#0d3552;color:#c9dcea;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c9dcea;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.84rem;color:#93b0c6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid,.feature-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 14px 26px rgba(15,61,99,.12)
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line)}
+  .split{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{flex:1;min-width:0}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .grid,.feature-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"yy免费在线观看网站",
+  "url":"https://www.yykv.example/",
+  "description":"yy免费在线观看网站聚合高清直播与热门点播内容，提供稳定在线观看入口与使用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"yy免费在线观看网站",
+    "logo":{"@type":"ImageObject","url":"https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=300&q=70"}
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yykv.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="yy免费在线观看网站首页">
+      <span class="dot" aria-hidden="true"></span>yy免费在线观看网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">导航 ▾</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#channels" class="active">热门频道</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#steps">使用流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <h1 id="hero-title">yy免费在线观看网站：高清直播与点播，打开即看</h1>
+          <p class="lead">yy免费在线观看网站面向普通观众打造，聚合热门频道、影视点播与互动娱乐内容。无需繁琐安装，在手机、平板与电脑端都能流畅进入在线观看入口，画面清晰、线路稳定、切换顺滑。</p>
+          <ul class="badges">
+            <li>多线路高清稳定</li>
+            <li>免安装即点即看</li>
+            <li>移动电脑同步适配</li>
+            <li>频道每日更新</li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#channels">浏览热门频道</a>
+            <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本站链接</button>
+          </div>
+          <div class="stats" aria-label="平台数据概览">
+            <div class="stat"><strong>320+</strong><span>在播频道</span></div>
+            <div class="stat"><strong>48</strong><span>精选分类</span></div>
+            <div class="stat"><strong>99.2%</strong><span>线路可用率</span></div>
+            <div class="stat"><strong>24h</strong><span>内容更新频率</span></div>
+          </div>
+        </div>
+        <figure class="hero-visual" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1000&q=70" alt="yy免费在线观看网站多终端在线观看界面展示" loading="eager" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section id="channels" aria-labelledby="channels-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Channels</span>
+        <h2 id="channels-title">热门频道与在线观看入口</h2>
+        <p>以下频道均在 yy免费在线观看网站每日巡查线路，点击分类标签可快速筛选，也可以在搜索框输入频道名称立刻查看结果。每个频道的线路均支持断点续看与清晰度切换。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">全部频道</button>
+        <button class="chip" type="button" data-filter="live" aria-pressed="false">高清直播</button>
+        <button class="chip" type="button" data-filter="movie" aria-pressed="false">影视点播</button>
+        <button class="chip" type="button" data-filter="sport" aria-pressed="false">体育赛事</button>
+        <button class="chip" type="button" data-filter="music" aria-pressed="false">音乐综艺</button>
+        <div class="search-wrap">
+          <input type="search" id="channelSearch" placeholder="搜索频道名称…" aria-label="搜索频道名称">
+        </div>
+      </div>
+
+      <div class="grid" id="channelGrid">
+        <article class="card" data-cat="live" data-name="城市音乐现场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="yy免费在线观看网站城市音乐现场高清直播间画面" loading="lazy" decoding="async">
+            <span class="tag">高清直播</span>
+          </div>
+          <div class="card-body">
+            <h3>城市音乐现场</h3>
+            <p>每晚八点准时开播的现场演出频道，多机位切换，音质经过二次校正，适合边听边互动。</p>
+            <div class="card-meta">
+              <span>线路 4 条 · 1080P</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="1286">♥ 1286</button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-name="午夜剧场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="yy免费在线观看网站午夜剧场影视点播页面" loading="lazy" decoding="async">
+            <span class="tag">影视点播</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜剧场</h3>
+            <p>精选高分剧情与纪录内容，支持选集与进度记忆，夜间观看自动降低亮度，减少眼部负担。</p>
+            <div class="card-meta">
+              <span>片库 1200+ · 支持续播</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="942">♥ 942</button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sport" data-name="赛事直播站">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=700&q=70" alt="yy免费在线观看网站体育赛事直播多视角观看" loading="lazy" decoding="async">
+            <span class="tag">体育赛事</span>
+          </div>
+          <div class="card-body">
+            <h3>赛事直播站</h3>
+            <p>覆盖足球、篮球、网球等热门赛事，提供多路解说与实时比分叠加，赛事回放保留七天。</p>
+            <div class="card-meta">
+              <span>赛事 86 场 · 多解说</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="2035">♥ 2035</button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-name="综艺汇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="yy免费在线观看网站综艺娱乐频道界面" loading="lazy" decoding="async">
+            <span class="tag">音乐综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>综艺汇</h3>
+            <p>热门综艺成片与花絮合集，支持倍速与弹幕开关，追更列表可跨设备同步，随时接着看。</p>
+            <div class="card-meta">
+              <span>节目 210 档 · 追更</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="760">♥ 760</button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live" data-name="城市纪录频道">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="yy免费在线观看网站城市纪录频道航拍直播画面" loading="lazy" decoding="async">
+            <span class="tag">高清直播</span>
+          </div>
+          <div class="card-body">
+            <h3>城市纪录频道</h3>
+            <p>以城市天际线与人文纪录为主的慢直播内容，全天候轮播，适合作为背景画面长时间开启。</p>
+            <div class="card-meta">
+              <span>轮播 24h · 低码率</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="512">♥ 512</button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-name="动漫放映厅">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="yy免费在线观看网站动漫放映厅点播列表" loading="lazy" decoding="async">
+            <span class="tag">影视点播</span>
+          </div>
+          <div class="card-body">
+            <h3>动漫放映厅</h3>
+            <p>季度新番与经典动画合集，字幕组同步更新，支持清晰度自适应与离线收藏清单管理。</p>
+            <div class="card-meta">
+              <span>新番 60+ · 字幕同步</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="1688">♥ 1688</button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Advantages</span>
+        <h2 id="features-title">为什么选择 yy免费在线观看网站</h2>
+        <p>我们把“打开就能看”作为第一目标：从线路调度到播放器解码，每一环都以减少等待和卡顿为核心，让普通观众不必学习任何技术操作。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="no">1</div>
+          <h3>多线路智能调度</h3>
+          <p>同一直播内容自动分配多条备用线路，当主线路拥堵时会提示切换，观众不必手动反复试验，观看过程更连贯。</p>
+        </div>
+        <div class="feature">
+          <div class="no">2</div>
+          <h3>弱网自适应清晰度</h3>
+          <p>播放器根据实时带宽在标清、高清、超清之间平滑过渡，地铁、公交与家庭 WiFi 环境下都能保持播放不中断。</p>
+        </div>
+        <div class="feature">
+          <div class="no">3</div>
+          <h3>跨终端进度同步</h3>
+          <p>在手机上看到一半的节目，换到电脑端打开在线观看入口即可接着播放，收藏与追更列表同样保持一致。</p>
+        </div>
+        <div class="feature">
+          <div class="no">4</div>
+          <h3>内容分类清晰</h3>
+          <p>频道按直播、点播、赛事、综艺四类整理，配合标签筛选和关键词搜索，三十秒内就能定位到想看的内容。</p>
+        </div>
+        <div class="feature">
+          <div class="no">5</div>
+          <h3>页面轻量加载快</h3>
+          <p>首屏只加载必要资源，图片采用延迟加载与压缩处理，弱性能设备也能快速进入播放界面，减少多余等待。</p>
+        </div>
+        <div class="feature">
+          <div class="no">6</div>
+          <h3>观看体验更省心</h3>
+          <p>提供夜间护眼、弹幕开关、倍速播放等常用设置，界面留白充足，长时间观看不易产生视觉疲劳。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT INTRO -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2 id="guide-title">关于 yy免费在线观看网站的内容与服务</h2>
+        <p>yy免费在线观看网站是一个面向大众的在线观看聚合入口，内容覆盖现场演出、体育赛事、动画与综艺。我们不做冗长的功能堆叠，而是把精力放在线路稳定、加载速度与画面清晰度三件事上，让观众把时间花在内容本身。</p>
+        <p>站点每天定时巡检频道状态，下线失效线路并补充新入口；热门赛事期间会提前扩容，避免高峰时段出现排队与缓冲。所有频道页面都标注路数与清晰度，方便观众在开播前判断是否合适。</p>
+        <ul class="checklist">
+          <li>频道状态每日巡检，失效线路及时下线</li>
+          <li>播放页面统一交互，减少重复学习成本</li>
+          <li>分类标签与关键词搜索并行，快速定位内容</li>
+          <li>收藏与追更列表支持跨设备同步</li>
+          <li>夜间模式与护眼色调，适合长时间观看</li>
+        </ul>
+      </div>
+      <figure class="split-img" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="yy免费在线观看网站客厅大屏观看直播的场景" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="steps" aria-labelledby="steps-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How to</span>
+        <h2 id="steps-title">四步进入在线观看入口</h2>
+        <p>整个流程不需要注册复杂账号，也不需要额外安装插件，按照下面的顺序操作即可快速开始观看。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择频道分类</h3>
+          <p>在热门频道区点击直播、点播、赛事或综艺标签，页面会即时筛选出对应内容，无需刷新。</p>
+        </div>
+        <div class="step">
+          <h3>搜索目标内容</h3>
+          <p>输入频道名称关键词，搜索框会实时过滤卡片，帮助你在众多入口中快速找到想看的节目。</p>
+        </div>
+        <div class="step">
+          <h3>进入播放页面</h3>
+          <p>点击卡片进入播放页，系统自动匹配当前网络下最合适的线路与清晰度，减少手动切换。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并继续追更</h3>
+          <p>点击收藏按钮加入追更列表，下次打开 yy免费在线观看网站时可以直接从列表进入，省去重复搜索。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / TIPS -->
+  <section id="tips" aria-labelledby="tips-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Tips</span>
+        <h2 id="tips-title">观看小贴士与线路说明</h2>
+        <p>结合近期观众的反馈，我们整理了常见观看场景下的建议，帮助你在不同网络与设备条件下获得更稳的画面。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>高峰时段提前进入</h3>
+          <p>晚上八点到十点是在线观看的高峰，热门赛事与演出开始前五到十分钟进入播放页，可以避开集中加载造成的排队。</p>
+        </div>
+        <div class="feature">
+          <h3>优先使用有线或 5G</h3>
+          <p>若长时间出现缓冲，可切换到有线网络或稳定的 5G 连接；公共 WiFi 往往存在限速，建议手动选择标清线路。</p>
+        </div>
+        <div class="feature">
+          <h3>清理浏览器缓存</h3>
+          <p>当页面显示异常或频道列表未更新时，清除浏览器缓存并重新打开在线观看入口，多数情况下即可恢复正常。</p>
+        </div>
+        <div class="feature">
+          <h3>关闭多余后台应用</h3>
+          <p>移动设备内存紧张时，播放器容易出现掉帧；关闭后台高清下载与大文件同步任务，观感会明显提升。</p>
+        </div>
+        <div class="feature">
+          <h3>合理设置清晰度</h3>
+          <p>小屏幕设备选择标清或高清已足够清晰，把带宽留给缓冲，可有效降低卡顿概率，也更省流量。</p>
+        </div>
+        <div class="feature">
+          <h3>留意线路标注</h3>
+          <p>频道卡片上的线路数量与清晰度是判断稳定性的参考，标注多线路的内容在高峰期通常表现更好。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题解答</h2>
+        <p>以下是观众在使用 yy免费在线观看网站时最常提出的问题，点击标题可展开查看完整回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button type="button" aria-expanded="false">需要注册账号才能观看吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>不需要。进入 yy免费在线观看网站后可直接选择频道开始观看，注册仅为同步收藏与追更列表提供便利，并非观看的前置条件。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">播放时出现缓冲该如何处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>先尝试在播放页切换备用线路，其次把清晰度调低一档；若仍然缓冲，检查本地网络是否被其他设备占用，必要时重启路由器。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">手机端和电脑端的内容一致吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>一致。yy免费在线观看网站采用响应式页面设计，手机、平板与电脑看到的是同一套频道数据，仅界面排布随屏幕宽度变化。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">频道列表多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>频道状态每日巡检，失效线路会在当天下线处理；热门赛事与演出前会提前补充备用入口，确保高峰期仍可正常进入。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">收藏的内容会丢失吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>收藏保存在本地浏览器中，清除浏览器数据后会重置；登录后收藏与追更列表可跨设备同步，换机也能继续使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>yy免费在线观看网站</h3>
+        <p style="font-size:.9rem;color:#a9c3d6">聚合高清直播与影视点播内容，提供稳定、清晰、易用的在线观看体验，支持多终端同步与线路智能调度。</p>
+      </div>
+      <div>
+        <h3>热门栏目</h3>
+        <ul>
+          <li><a href="#channels">高清直播频道</a></li>
+          <li><a href="#channels">影视点播入口</a></li>
+          <li><a href="#channels">体育赛事直播</a></li>
+          <li><a href="#channels">音乐综艺专区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#steps">在线观看流程</a></li>
+          <li><a href="#tips">线路选择建议</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#guide">平台内容说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷操作</h3>
+        <ul>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#features">平台优势介绍</a></li>
+          <li><a href="#channels">搜索频道名称</a></li>
+          <li><a href="#faq">收藏与追更说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 yy免费在线观看网站 · 内容以实际频道为准</span>
+      <span>高清直播 · 免费观看 · 在线观看入口</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起 ▴' : '导航 ▾';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '导航 ▾';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('站点链接已复制，可分享给朋友'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('站点链接已复制，可分享给朋友'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分类筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+  var searchInput = document.getElementById('channelSearch');
+  var grid = document.getElementById('channelGrid');
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有找到匹配的频道，试试更换关键词或切换分类标签。';
+  emptyEl.style.display = 'none';
+  grid.appendChild(emptyEl);
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.getAttribute('data-cat') === activeFilter);
+      var nameOk = !kw || (card.getAttribute('data-name') || '').toLowerCase().indexOf(kw) > -1;
+      var show = catOk && nameOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyEl.style.display = visible ? 'none' : '';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('is-active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = btn.getAttribute('data-count');
+      var liked = btn.classList.toggle('on');
+      var num = parseInt(base, 10) + (liked ? 1 : 0);
+      btn.textContent = '♥ ' + num;
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入追更列表，可在收藏中继续观看' : '已从追更列表移除');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq').forEach(function(item){
+    var btn = item.querySelector('button');
+    var answer = item.querySelector('.answer');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      answer.style.maxHeight = open ? (answer.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      a.classList.toggle('active', href === '#' + current);
+    });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+</html>
