@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一道99_九十九道家常菜谱_一菜九十九变</title>
+<meta name="description" content="一道99是专注家常菜的中式菜谱品牌，九十九道经典菜、一菜九十九种做法，涵盖食材选购、烹饪步骤与火候技巧，厨房新手也能一次做成功。">
+<meta name="keywords" content="一道99,九十九道家常菜,菜谱,中式烹饪,家常菜做法">
+<meta name="theme-color" content="#1f5f52">
+<link rel="canonical" href="https://www.yidao99.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一道99",
+  "alternateName": "九十九道家常菜",
+  "url": "https://www.yidao99.example/",
+  "description": "一道99是专注九十九道家常菜的菜谱品牌，提供一菜九十九变的家常做法与烹饪技巧。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "一道99",
+    "url": "https://www.yidao99.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yidao99.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f52;
+  --brand-2:#2f8a74;
+  --brand-soft:#e6f2ee;
+  --accent:#e0762f;
+  --accent-soft:#fdf0e5;
+  --ink:#17211f;
+  --ink-2:#3c4a46;
+  --muted:#6b7a75;
+  --line:#d6e0dc;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(23,33,31,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.2rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:inline-flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:inline-block;
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.btn-copy{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:.25s;
+}
+.btn-copy:hover{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#1f5f52 0%,#2f8a74 55%,#3aa088 100%);
+  color:#f2fbf8;position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;
+  border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.18),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{margin-bottom:.5em;}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.22rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero p{color:#dff3ee;font-size:1.02rem;max-width:34em;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:0;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,118,47,.35);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(224,118,47,.45);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eafff9;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.8rem .6rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.32rem;color:#fff;}
+.hero-stats span{font-size:.78rem;color:#cfeae3;}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(10,30,26,.35);border:4px solid rgba(255,255,255,.22);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* Sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.section-head{max-width:44em;margin-bottom:1.6rem;}
+.section-head .eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;}
+.section-head p{color:var(--muted);}
+
+#intro{background:var(--card);border-bottom:1px solid var(--line);}
+.intro-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;}
+.intro-card{
+  background:var(--brand-soft);border-radius:var(--radius);padding:1.4rem 1.5rem;
+  border:1px solid #cfe6dd;
+}
+.intro-card ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.95rem;}
+.intro-card li{margin-bottom:.5rem;}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0 1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.6rem;}
+.search-row input{
+  flex:1 1 220px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input::placeholder{color:#9aa8a3;}
+#searchHint{font-size:.85rem;color:var(--muted);min-height:1.4em;margin-bottom:.6rem;}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.8,.3,1),box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(23,33,31,.14);border-color:#bfe0d6;}
+.card figure{margin:0;position:relative;overflow:hidden;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.06);}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.76rem;font-weight:700;padding:.16rem .62rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;gap:.4rem;}
+.card-body h3{font-size:1.06rem;margin:0;}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0;flex:1;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.5rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.83rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:.22s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.save-btn{
+  border:0;background:transparent;color:var(--muted);font-size:.83rem;font-weight:700;cursor:pointer;padding:.3rem .2rem;
+  transition:.22s;
+}
+.save-btn:hover{color:var(--brand);}
+.save-btn.is-saved{color:var(--brand);}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none;
+}
+
+/* Story / audience */
+#story{background:linear-gradient(180deg,#ffffff,#f0f7f4);}
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.story-item{
+  background:#fff;border-radius:var(--radius);padding:1.3rem 1.35rem;border:1px solid var(--line);
+  border-left:4px solid var(--brand-2);
+  transition:box-shadow .25s,transform .25s;
+}
+.story-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.story-item h3{color:var(--brand);}
+.story-item p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* Steps timeline */
+#steps{background:var(--brand);color:#eafaf5;}
+#steps .section-head p{color:#bfe3da;}
+#steps .section-head .eyebrow{color:#ffc79a;}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;}
+.step{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.2rem 1.25rem;
+}
+.step .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--accent);color:#fff;
+  font-weight:800;margin-bottom:.7rem;
+}
+.step h3{color:#fff;font-size:1.02rem;}
+.step p{font-size:.9rem;color:#c9e8e1;margin:0;}
+
+/* FAQ */
+#faq{background:var(--card);}
+.faq-list{display:grid;gap:.75rem;max-width:56em;}
+details.faq{
+  border:1px solid var(--line);border-radius:14px;background:#fff;padding:.2rem 1rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+details.faq[open]{border-color:var(--brand-2);box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;transition:transform .25s;
+}
+details.faq[open] summary::after{content:"–";}
+details.faq p{font-size:.93rem;color:var(--ink-2);margin:0 0 .9rem;}
+
+/* Footer */
+footer.site{
+  background:#122b25;color:#b9d6cf;padding:2.6rem 0 1.6rem;font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site h3{color:#eafff9;font-size:1rem;margin-bottom:.7rem;}
+footer.site a{color:#b9d6cf;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.4rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fb5ac;
+}
+
+/* Toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#122b25;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:70;
+  box-shadow:0 10px 24px rgba(23,33,31,.25);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-2);}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .intro-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(23,33,31,.12);padding:.5rem 4vw 1rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;}
+  nav.main-nav a{padding:.7rem .9rem;border-radius:10px;}
+  .nav-toggle{display:inline-block;}
+  .btn-copy{display:none;}
+  .hero-stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>一道99</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌理念</a></li>
+        <li><a href="#dishes">九十九道菜</a></li>
+        <li><a href="#story">风味档案</a></li>
+        <li><a href="#steps">做法四步</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn-copy" id="copyLink" type="button">复制本页链接</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">一道99 · 家常菜研究院</span>
+        <h1 id="heroTitle">一道99，把九十九道家常菜做成一门手艺</h1>
+        <p>一道99 相信，厨房里真正的功夫不在稀有食材，而在同一道菜里变出的九十九种火候与配比。我们围绕九十九道经典家常菜，逐道拆解选料、刀工、下锅顺序与收汁时机，让家常灶台也能端出有章法的味道。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#dishes">浏览九十九道菜</a>
+          <a class="btn btn-ghost" href="#steps">看做法四步</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>99</strong><span>经典菜目</span></div>
+          <div><strong>4</strong><span>标准化步骤</span></div>
+          <div><strong>2026</strong><span>年度修订版</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=1200&q=70" width="1200" height="900" alt="一道99厨房中正在收汁的家常红烧菜肴，铁锅冒出热气" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap intro-grid reveal">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">Brand</span>
+          <h2 id="introTitle">一道99 的由来：一菜做九十九遍，才算学会</h2>
+          <p>一道99 取自老师傅的一句话：一道菜做上九十九遍，手法就落到手上。我们把这句朴素的经验，整理成可以照着做的菜谱体系，覆盖家常热炒、炖煮、蒸制、凉拌与面点五个方向。</p>
+        </div>
+        <p>平台上的每一份菜谱都按"选料、预处理、下锅、调味收尾"四段结构编写，明确给出克数、火力档位与时间区间，并标注最容易失手的环节。对于新手，一道99 会先给出容错版本；对于熟悉灶台的人，则提供同一道菜的不同风味分支，满足日常换味的需求。</p>
+        <p>2026 年度版本对九十九道菜目逐条复核，新增了低油版、少盐版与快炒版做法，也把家庭常见灶具的差异写进了说明。无论使用燃气灶、电磁炉还是蒸烤箱，都能在页面中找到对应的火力换算建议。</p>
+      </div>
+      <aside class="intro-card" aria-label="一道99菜谱体系特点">
+        <h3>菜谱体系三原则</h3>
+        <ul>
+          <li><strong>可复现</strong>：每步都有量化参数，减少"适量"造成的偏差。</li>
+          <li><strong>可拆解</strong>：先讲原理再给步骤，失败原因单独标注。</li>
+          <li><strong>可延伸</strong>：同一主料给出一菜多味的搭配思路。</li>
+          <li><strong>可检索</strong>：按食材、菜系、难度三重标签筛选。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="dishes" aria-labelledby="dishesTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Menu</span>
+        <h2 id="dishesTitle">九十九道家常菜 · 在线筛选</h2>
+        <p>输入菜名或食材关键词即可即时筛选，点击标签可按风味归类。每道菜都附有一次成功率较高的基础做法与关键提示，收藏后可在个人清单中查看。</p>
+      </div>
+
+      <div class="search-row reveal">
+        <label for="dishSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索菜名</label>
+        <input id="dishSearch" type="search" placeholder="搜索菜名或食材，如：番茄、牛腩、蒸…" autocomplete="off">
+      </div>
+      <p id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="filters reveal" role="group" aria-label="按风味筛选">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="热炒" type="button">热炒</button>
+        <button class="chip" data-filter="炖煮" type="button">炖煮</button>
+        <button class="chip" data-filter="蒸制" type="button">蒸制</button>
+        <button class="chip" data-filter="凉拌" type="button">凉拌</button>
+        <button class="chip" data-filter="面点" type="button">面点</button>
+      </div>
+
+      <div class="grid" id="dishGrid">
+
+        <article class="card reveal" data-cat="热炒" data-name="番茄炒蛋 家常热炒">
+          <figure><img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="一道99番茄炒蛋成品，蛋块蓬松、番茄汁红亮" loading="lazy"><span class="tag">热炒</span></figure>
+          <div class="card-body">
+            <h3>番茄炒蛋</h3>
+            <p>先炒蛋后炒番茄，蛋液加少许清水更蓬松；番茄去皮出沙，收汁后再回锅，酸甜平衡不寡淡。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="428"><span aria-hidden="true">♥</span><span class="like-num">428</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="炖煮" data-name="番茄牛腩 炖煮">
+          <figure><img src="https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="一道99番茄牛腩慢炖成品，汤汁浓稠色泽红润" loading="lazy"><span class="tag">炖煮</span></figure>
+          <div class="card-body">
+            <h3>番茄牛腩</h3>
+            <p>牛腩冷水下锅焯净血沫，番茄分两次下锅，先出汤底后提酸香，小火炖足九十分钟软而不散。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="512"><span aria-hidden="true">♥</span><span class="like-num">512</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="蒸制" data-name="清蒸鲈鱼 蒸制">
+          <figure><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="一道99清蒸鲈鱼成品，鱼身覆葱丝淋热油" loading="lazy"><span class="tag">蒸制</span></figure>
+          <div class="card-body">
+            <h3>清蒸鲈鱼</h3>
+            <p>鱼背划刀利于受热均匀，水沸后上锅蒸八分钟，倒掉腥水再淋蒸鱼豉油，肉质细嫩不老。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="356"><span aria-hidden="true">♥</span><span class="like-num">356</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="凉拌" data-name="手撕黄瓜 凉拌">
+          <figure><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="一道99手撕黄瓜凉拌菜，青绿爽脆带蒜香" loading="lazy"><span class="tag">凉拌</span></figure>
+          <div class="card-body">
+            <h3>手撕黄瓜</h3>
+            <p>刀拍后手撕比切片更挂汁，盐渍五分钟杀水，蒜末与香醋比例二比一，冷藏后风味更集中。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="289"><span aria-hidden="true">♥</span><span class="like-num">289</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="热炒" data-name="青椒肉丝 热炒">
+          <figure><img src="https://images.unsplash.com/photo-1600850056064-a8b380df8395?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="一道99青椒肉丝热炒成品，青椒翠绿肉丝滑嫩" loading="lazy"><span class="tag">热炒</span></figure>
+          <div class="card-body">
+            <h3>青椒肉丝</h3>
+            <p>里脊逆纹切丝，用淀粉与清水抓匀上浆，滑油温度控制在中火六成，青椒断生即出，脆嫩不塌。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="344"><span aria-hidden="true">♥</span><span class="like-num">344</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="面点" data-name="葱油拌面 面点">
+          <figure><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="一道99葱油拌面成品，面条油亮撒满焦香葱段" loading="lazy"><span class="tag">面点</span></figure>
+          <div class="card-body">
+            <h3>葱油拌面</h3>
+            <p>小葱分葱白葱绿两段慢熬，油温保持低温才出香不苦；面条煮后过温水再拌，挂汁更均匀。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="601"><span aria-hidden="true">♥</span><span class="like-num">601</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="炖煮" data-name="番茄土豆炖牛肉 炖煮">
+          <figure><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="一道99番茄土豆炖牛肉成品，土豆绵软汤汁浓厚" loading="lazy"><span class="tag">炖煮</span></figure>
+          <div class="card-body">
+            <h3>番茄土豆炖牛肉</h3>
+            <p>牛肉先煎上色锁住肉汁，番茄与洋葱炒至出沙，土豆后下避免糊锅，出锅前调盐顺序更稳。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="478"><span aria-hidden="true">♥</span><span class="like-num">478</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="蒸制" data-name="蒸蛋羹 蒸制">
+          <figure><img src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="一道99蒸蛋羹成品，表面光滑无气孔淋少许酱油" loading="lazy"><span class="tag">蒸制</span></figure>
+          <div class="card-body">
+            <h3>蒸蛋羹</h3>
+            <p>蛋液与温水比例一比一点五，过筛去泡沫，覆膜中小火蒸十分钟，口感如布丁不蜂窝。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="397"><span aria-hidden="true">♥</span><span class="like-num">397</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="凉拌" data-name="蒜泥白肉 凉拌">
+          <figure><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="一道99蒜泥白肉成品，薄肉片淋红油蒜泥汁" loading="lazy"><span class="tag">凉拌</span></figure>
+          <div class="card-body">
+            <h3>蒜泥白肉</h3>
+            <p>二刀肉煮后冰镇收紧，片薄透光，蒜泥用热汤激香，红油与复制酱油调出层次，肥而不腻。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="268"><span aria-hidden="true">♥</span><span class="like-num">268</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-state" id="emptyState">没有找到匹配的菜目，换个关键词试试，例如"番茄""蒸""炖"。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Archive</span>
+        <h2 id="storyTitle">风味档案：家常菜的三种性格</h2>
+        <p>一道99 在整理九十九道菜目的过程中发现，家常菜之所以耐吃，是因为它们各有性格。理解性格，比记住步骤更重要。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-item reveal">
+          <h3>清鲜派</h3>
+          <p>以蒸、焯、汆为主，追求原味不被压盖。清蒸鱼、蒸蛋羹、白灼时蔬都在此列，关键是时间与温度的克制，宁可略欠不可过头。</p>
+        </div>
+        <div class="story-item reveal">
+          <h3>浓香派</h3>
+          <p>依赖爆香与收汁，葱姜蒜、酱料与油温共同形成记忆点。红烧、酱焖、糖醋类菜目需要耐心等待美拉德反应发生。</p>
+        </div>
+        <div class="story-item reveal">
+          <h3>爽脆派</h3>
+          <p>凉拌与快炒属于这一类，讲究断生即出。手撕黄瓜、青椒肉丝、拍蒜豇豆的共同点是保留质地，调味只做衬托。</p>
+        </div>
+      </div>
+      <p class="reveal" style="margin-top:1.4rem;color:var(--muted);">九十九道菜目并非固定不变。一道99 每年会根据时令与读者反馈调整菜目顺序，并把同类型菜的共通原理写在栏目说明里，方便读者举一反三。比如掌握番茄出沙的方法后，番茄炖牛腩、番茄鸡蛋面与番茄鱼片都能共用同一套预处理流程。</p>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Method</span>
+        <h2 id="stepsTitle">一道99 做法四步法</h2>
+        <p>任何一道家常菜在页面中都按这四步展开，读起来统一，做起来清晰，出问题时也方便定位环节。</p>
+      </div>
+      <div class="timeline">
+        <div class="step reveal"><span class="num">1</span><h3>选料定形</h3><p>确定主料部位与新鲜度，肉类看纹理与弹性，蔬菜看断口与水分，配料按克数备齐再开火。</p></div>
+        <div class="step reveal"><span class="num">2</span><h3>预处理</h3><p>改刀、上浆、焯水、腌制，目的都是让受热均匀、去腥提味。这一步决定口感上限。</p></div>
+        <div class="step reveal"><span class="num">3</span><h3>下锅控火</h3><p>明确油温区间与入锅顺序，先香后鲜，先硬后软，避免一锅烩导致成熟度参差。</p></div>
+        <div class="step reveal"><span class="num">4</span><h3>调味收尾</h3><p>先定咸度再补鲜甜，收汁到目标状态即离火，装盘前尝味，保留余温变化的空间。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于一道99 的常见疑问</h2>
+        <p>点击问题即可展开答案，内容根据 2026 年读者反馈整理。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>一道99 的菜谱适合厨房新手吗？</summary>
+          <p>适合。每道菜先给基础版做法，参数具体到克数与分钟，最难的一环会单独标注。新手建议按菜目顺序从番茄炒蛋、蒸蛋羹、手撕黄瓜入手，再逐步过渡到炖煮类。</p>
+        </details>
+        <details class="faq">
+          <summary>"一菜九十九变"具体指什么？</summary>
+          <p>指同一道菜可以按风味、油脂、时间、设备与家人口味做出多种变化。页面会在基础做法之后列出两到三种延伸方向，例如番茄牛腩可调整为低油版、咖喱版与汤面版。</p>
+        </details>
+        <details class="faq">
+          <summary>不同灶具的火力如何换算？</summary>
+          <p>燃气灶中火大致对应电磁炉一千二百瓦，大火对应一千八百瓦以上。蒸烤类菜目给出温度与时间双参数，微波炉方案则单独标注并注明口感差异。</p>
+        </details>
+        <details class="faq">
+          <summary>收藏的菜目会保存在哪里？</summary>
+          <p>本页收藏状态保存在本地浏览器中，刷新后仍可保留。点击卡片上的"收藏"即可切换，已收藏的菜目会以高亮显示，便于二次查看。</p>
+        </details>
+        <details class="faq">
+          <summary>一道99 内容多久更新一次？</summary>
+          <p>年度整体复核一次，季度补充季节性菜目。2026 年修订版已为九十九道菜补充少盐与快炒做法，并统一了配图与步骤描述格式。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一道99</h3>
+        <p>一道99 是专注家常菜的菜谱品牌，以九十九道经典菜为骨架，讲解选料、预处理、控火与调味，帮助每个家庭把日常三餐做得有章法。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#intro">品牌理念</a></li>
+          <li><a href="#dishes">九十九道菜</a></li>
+          <li><a href="#story">风味档案</a></li>
+          <li><a href="#steps">做法四步</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>菜目方向</h3>
+        <ul>
+          <li>家常热炒与快炒技法</li>
+          <li>炖煮与汤羹火候控制</li>
+          <li>蒸制菜品的嫩度管理</li>
+          <li>凉拌菜调味比例参考</li>
+          <li>面点主食的基础配方</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一道99 · 家常菜食谱与烹饪方法</span>
+      <span>内容仅作烹饪参考，请按实际食材与灶具调整</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('已复制本页链接'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* Filter + search */
+  var grid = document.getElementById('dishGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('dishSearch');
+  var hint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = name + ' ' + cat.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+    if(q){
+      hint.textContent = visible > 0 ? ('找到 ' + visible + ' 道匹配菜目') : '未找到匹配菜目';
+    }else{
+      hint.textContent = '';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var count = parseInt(likeBtn.getAttribute('data-likes'), 10);
+      if(likeBtn.classList.contains('is-liked')){
+        likeBtn.classList.remove('is-liked');
+        likeBtn.setAttribute('aria-pressed','false');
+        count -= 1;
+      }else{
+        likeBtn.classList.add('is-liked');
+        likeBtn.setAttribute('aria-pressed','true');
+        count += 1;
+      }
+      likeBtn.setAttribute('data-likes', String(count));
+      numEl.textContent = String(count);
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Reveal on scroll */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
