@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51每日爆料主题大赛_每日爆料大赛报名_爆料选题评选活动</title>
+<meta name="description" content="51每日爆料主题大赛官网，提供每日爆料大赛报名、选题征集、评选规则与获奖公示，助力达人参与爆料，获取创作灵感与荣誉奖励。">
+<meta name="keywords" content="51每日爆料主题大赛,每日爆料大赛报名,爆料选题评选">
+<link rel="canonical" href="https://www.51daily爆料.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51每日爆料主题大赛",
+  "url": "https://www.51daily-liaoliao.example.com/",
+  "logo": "https://www.51daily-liaoliao.example.com/logo.png",
+  "description": "51每日爆料主题大赛是面向内容创作者与爆料达人的年度主题征集与评选平台，持续输出每日爆料选题、投稿指南与获奖公示。",
+  "foundingDate": "2023-03-18",
+  "sameAs": [
+    "https://weibo.com/51dailyliaoliao",
+    "https://www.douyin.com/51dailyliaoliao"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51每日爆料主题大赛",
+  "url": "https://www.51daily-liaoliao.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51daily-liaoliao.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#1b4d6b;
+  --main-deep:#12374d;
+  --accent:#e0573a;
+  --accent-soft:#fdeee9;
+  --teal:#2f9e8f;
+  --ink:#1c2630;
+  --ink-soft:#40505e;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --shadow:0 8px 26px rgba(24,54,74,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--main-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#f0a05c);
+  display:inline-block;flex:0 0 auto;
+}
+nav.main ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main a{
+  font-size:.95rem;color:var(--ink-soft);padding:.3rem 0;position:relative;transition:color .2s;
+}
+nav.main a::after{
+  content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent);transition:width .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--main-deep);}
+nav.main a:hover::after,nav.main a:focus-visible::after{width:100%;}
+.nav-cta{
+  background:var(--accent);color:#fff;padding:.5rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;
+}
+.nav-cta:hover,.nav-cta:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(224,87,58,.35);}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:40px;
+  cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--main-deep);border-radius:2px;transition:.25s;}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,var(--main-deep) 0%,#1f5d7f 55%,#2a7c8a 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(224,87,58,.55),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:2;}
+.hero-kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.9rem);font-weight:800;margin-bottom:.7rem;}
+.hero h1 em{font-style:normal;color:#ffd7c9;}
+.hero p.lead{font-size:1.03rem;color:#dceaef;max-width:34em;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.68rem 1.5rem;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9472c;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.24);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(6,28,42,.4);border:4px solid rgba(255,255,255,.22);
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;}
+.hero-stats div{font-size:.86rem;color:#cfe1e8;}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff;font-family:Georgia,serif;}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--main-deep);}
+.section-head h2::before{
+  content:"";display:inline-block;width:.55rem;height:1.15em;background:var(--accent);border-radius:4px;
+  margin-right:.6rem;vertical-align:-.14em;
+}
+.section-head p{color:var(--ink-soft);}
+.band-light{background:#fff;}
+.band-alt{background:linear-gradient(180deg,#eef5f8,#f7fbfc);}
+
+/* intro cards */
+.card-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd4e0;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--accent);
+  display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;color:var(--main-deep);}
+.card p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* topics */
+.filter-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.3rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;
+  color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--main);color:var(--main-deep);}
+.chip[aria-pressed="true"]{background:var(--main);color:#fff;border-color:var(--main);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;width:min(230px,52vw);
+  outline:none;transition:.2s;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--main);box-shadow:0 0 0 3px rgba(27,77,107,.13);}
+.topic-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.topic:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.topic img{aspect-ratio:16/10;object-fit:cover;}
+.topic-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.75rem;padding:.18rem .7rem;border-radius:999px;
+  background:var(--accent-soft);color:#b2432c;font-weight:600;
+}
+.topic h3{font-size:1.05rem;color:var(--main-deep);margin:0;}
+.topic p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.topic-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .9rem;font-size:.84rem;
+  cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover,.like-btn:focus-visible,.fav-btn:focus-visible{border-color:var(--main);color:var(--main-deep);}
+.like-btn.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.fav-btn.on{background:var(--teal);border-color:var(--teal);color:#fff;}
+.empty-msg{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;
+}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--main);border-radius:12px;padding:1.1rem 1.2rem;
+  transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.step span{
+  display:inline-block;font-family:Georgia,serif;font-weight:700;color:var(--accent);font-size:1.15rem;margin-bottom:.35rem;
+}
+.step h3{font-size:1rem;margin:0 0 .35rem;color:var(--main-deep);}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+
+/* news */
+.news-list{display:grid;gap:1.1rem;}
+.news-item{
+  display:grid;grid-template-columns:100px 1fr auto;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;transition:.25s;
+}
+.news-item:hover{border-color:#bcd4e0;box-shadow:var(--shadow);transform:translateX(4px);}
+.news-date{font-family:Georgia,serif;color:var(--main);font-weight:700;font-size:.95rem;}
+.news-item h3{font-size:1rem;margin:0 0 .25rem;color:var(--main-deep);}
+.news-item p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+.news-item .more{font-size:.85rem;color:var(--accent);font-weight:600;white-space:nowrap;}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.8rem;
+  transition:.25s;
+}
+.faq details[open]{border-color:#bcd4e0;box-shadow:var(--shadow);}
+.faq summary{cursor:pointer;font-weight:700;color:var(--main-deep);list-style:none;font-size:.98rem;display:flex;justify-content:space-between;gap:1rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;}
+.faq details[open] summary::after{content:"－";}
+.faq p{font-size:.92rem;color:var(--ink-soft);margin:.7rem 0 0;}
+
+/* join band */
+.join{
+  background:linear-gradient(130deg,#12374d,#2a7c8a);color:#fff;border-radius:22px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.join h2{font-size:clamp(1.3rem,2.3vw,1.8rem);color:#fff;}
+.join p{color:#d5e7ec;margin-bottom:1.2rem;}
+.join-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.join-form input{
+  flex:1 1 180px;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.1);color:#fff;padding:.7rem 1.1rem;font-size:.92rem;outline:none;
+}
+.join-form input::placeholder{color:#bfd8e0;}
+.join-form input:focus{background:rgba(255,255,255,.2);border-color:#fff;}
+.join-msg{font-size:.86rem;color:#ffd7c9;min-height:1.4em;margin-top:.6rem;}
+
+/* footer */
+footer.site{background:#0f2c3c;color:#a9c3cf;padding:3rem 0 1.6rem;}
+.foot-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr;margin-bottom:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.45rem;font-size:.9rem;}
+footer.site a:hover,footer.site a:focus-visible{color:#fff;text-decoration:underline;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--main-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 28px rgba(10,30,44,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:70;
+  box-shadow:0 8px 20px rgba(18,55,77,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover,.to-top:focus-visible{background:var(--accent);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,30,42,.6);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:90;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem 1.7rem;position:relative;
+  max-height:86vh;overflow:auto;box-shadow:0 24px 60px rgba(8,26,38,.4);
+}
+.modal h3{color:var(--main-deep);font-size:1.2rem;}
+.modal p{font-size:.94rem;color:var(--ink-soft);}
+.modal label{display:block;font-size:.88rem;color:var(--ink-soft);margin:.8rem 0 .3rem;font-weight:600;}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;font-family:inherit;
+  outline:none;color:var(--ink);background:#fff;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--main);box-shadow:0 0 0 3px rgba(27,77,107,.12);}
+.modal-close{
+  position:absolute;right:1rem;top:.9rem;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);
+}
+.modal-close:hover{color:var(--accent);}
+.modal-actions{display:flex;gap:.7rem;margin-top:1.2rem;flex-wrap:wrap;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .join{grid-template-columns:1fr;padding:2.2rem 1.6rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .menu-toggle{display:flex;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:340px;}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 5vw 1rem;}
+  nav.main li{border-bottom:1px solid var(--line);}
+  nav.main a{display:block;padding:.75rem 0;}
+  .nav-cta{display:none;}
+  .hero{padding:2.8rem 0 2.6rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .news-item{grid-template-columns:1fr;gap:.4rem;}
+  .news-item .more{justify-self:start;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>51每日爆料主题大赛</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">大赛简介</a></li>
+        <li><a href="#topics">爆料选题</a></li>
+        <li><a href="#rules">参赛流程</a></li>
+        <li><a href="#news">赛事动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">立即报名</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" id="openJoinTop">报名入口</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker">2026 年度主题征集已开启</span>
+        <h1>51每日爆料主题大赛：<em>每天一个爆料主题</em>，等你来写</h1>
+        <p class="lead">51每日爆料主题大赛面向全网内容创作者、社区观察者与行业达人，围绕每日更新的爆料主题展开选题征集与作品评选。参与者可自由选择选题，提交线索梳理、深度分析与现场观察，角逐年度爆料荣誉与创作激励。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">查看今日主题</a>
+          <a class="btn btn-ghost" href="#rules">了解参赛流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>365</strong>每年爆料主题天数</div>
+          <div><strong>18,600+</strong>累计参与创作者</div>
+          <div><strong>120</strong>年度优胜名额</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="51每日爆料主题大赛创作者在桌前整理每日爆料选题素材" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="band-light">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于这场每日爆料主题大赛</h2>
+        <p>51每日爆料主题大赛以“真实、可核查、有温度”为基本准则，把 quotidienne 的爆料主题做成可参与、可评选、可传播的公开赛事。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>每日一题，降低参与门槛</h3>
+          <p>每天上午 9 点发布一个爆料主题，涵盖城市生活、消费体验、公共服务与行业观察。参与者无需长篇，只需讲清一个细节，即可完成一次高质量爆料。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>三审机制，保证选题质量</h3>
+          <p>所有投稿经过线索真实性核验、表达清晰度评估与公共价值打分三道环节，由编辑团队与特邀评委共同决定当周推荐名单。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>荣誉与激励并行</h3>
+          <p>每日之星、周榜嘉宾与年度爆料人物三类荣誉持续开放，优胜者可获得创作激励、公开表彰，以及跨平台的内容推荐位。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>面向普通人的表达台</h3>
+          <p>无论专业与否，只要你长期观察某个街区、某个行业或某类人群，51每日爆料主题大赛都为你保留一条被看见的通道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" class="band-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>本期爆料选题一览</h2>
+        <p>以下为本期开放征集的爆料主题，可按赛道筛选，或直接搜索你关心的关键词。</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="选题筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部选题</button>
+        <button class="chip" data-cat="city" aria-pressed="false">城市生活</button>
+        <button class="chip" data-cat="consum" aria-pressed="false">消费体验</button>
+        <button class="chip" data-cat="service" aria-pressed="false">公共服务</button>
+        <button class="chip" data-cat="industry" aria-pressed="false">行业观察</button>
+        <div class="search-box">
+          <input type="search" id="topicSearch" placeholder="搜索爆料主题关键词" aria-label="搜索爆料主题">
+        </div>
+      </div>
+      <div class="topic-grid" id="topicGrid">
+        <article class="topic" data-cat="city" data-key="夜间菜市场 摊主 讲述">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=70" alt="城市夜间菜市场摊主整理摊位，对应夜间菜市场爆料主题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <span class="tag">城市生活</span>
+            <h3>夜间菜市场的摊主，正在说些什么</h3>
+            <p>记录一次深夜进货、一次收摊前的清仓，看城市另一面的作息与成本结构。</p>
+            <div class="topic-foot">
+              <button class="like-btn" data-like="128" aria-label="点赞该选题">♥ 128</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-cat="consum" data-key="外卖 包装 隐藏费用">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=700&q=70" alt="外卖餐食与包装细节，对应外卖包装费用爆料选题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <span class="tag">消费体验</span>
+            <h3>外卖包装里的三笔隐藏费用</h3>
+            <p>从一份订单小票出发，拆解包装费、配送费与餐盒溢价的实际去向。</p>
+            <div class="topic-foot">
+              <button class="like-btn" data-like="216" aria-label="点赞该选题">♥ 216</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-cat="service" data-key="社区 办事窗口 排队">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=70" alt="社区居民在办事窗口排队，对应窗口排队时长爆料选题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <span class="tag">公共服务</span>
+            <h3>社区办事窗口，一次排队的时间账</h3>
+            <p>用计时器和笔记，记录一次真实的办事流程，看看哪些环节还能更顺畅。</p>
+            <div class="topic-foot">
+              <button class="like-btn" data-like="94" aria-label="点赞该选题">♥ 94</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-cat="industry" data-key="二手 回收 拆解">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=70" alt="二手物品回收站点现场，对应回收行业爆料选题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <span class="tag">行业观察</span>
+            <h3>旧物回收站的一天，成本与流程</h3>
+            <p>跟随一位回收站经营者，看旧家电的估价、拆解与流转究竟如何发生。</p>
+            <div class="topic-foot">
+              <button class="like-btn" data-like="173" aria-label="点赞该选题">♥ 173</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-cat="city" data-key="公园 晨练 群体">
+          <img src="https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=700&q=70" alt="清晨公园晨练人群，对应城市公园晨练爆料选题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <span class="tag">城市生活</span>
+            <h3>公园晨练队的一天，从六点开始</h3>
+            <p>走近晨练群体，讲述他们的组织方式、场地协商与被忽略的公共需求。</p>
+            <div class="topic-foot">
+              <button class="like-btn" data-like="41" aria-label="点赞该选题">♥ 41</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="topic" data-cat="consum" data-key="健身房 会员卡 退费">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=70" alt="健身房器械区与会员到场场景，对应健身房会员卡爆料选题" loading="lazy" width="700" height="438">
+          <div class="topic-body">
+            <span class="tag">消费体验</span>
+            <h3>健身房会员卡，合同里的关键行</h3>
+            <p>逐条解读一份真实合同中的退费、转让与停卡条款，给同城读者一份参考。</p>
+            <div class="topic-foot">
+              <button class="like-btn" data-like="152" aria-label="点赞该选题">♥ 152</button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <div class="empty-msg" id="emptyMsg" hidden>没有找到匹配的爆料选题，换一个关键词试试，或点击“全部选题”查看本期完整列表。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules" class="band-light">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>参赛流程：四步完成一次爆料</h2>
+        <p>51每日爆料主题大赛不设复杂门槛，按以下四步即可完成一次完整投稿。</p>
+      </div>
+      <div class="timeline">
+        <article class="step"><span>Step 1</span><h3>选择当日主题</h3><p>浏览每日主题池，挑选一个你熟悉、有素材、能讲清楚的选题方向。</p></article>
+        <article class="step"><span>Step 2</span><h3>整理爆料素材</h3><p>准备的时间、地点、人物与关键细节，标注可核查的信息来源，避免主观臆断。</p></article>
+        <article class="step"><span>Step 3</span><h3>在线提交作品</h3><p>通过报名入口填写标题、简介与素材说明，上传图片或链接，完成提交。</p></article>
+        <article class="step"><span>Step 4</span><h3>等待评审与公示</h3><p>编辑团队与评委完成三审后，在每周榜单中公示入选名单与点评意见。</p></article>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-soft);font-size:.93rem;">评审标准由四个维度构成：线索真实性占 40%，叙述完整度占 25%，公共价值占 25%，表达方式占 10%。同一创作者每周最多入选三篇作品，年度总分取前十篇最高分累计。</p>
+    </div>
+  </section>
+
+  <section id="news" class="band-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>赛事动态与选题解析</h2>
+        <p>关于51每日爆料主题大赛的最新进展、评审观察与往期优秀作品复盘。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026-12-22</div>
+          <div>
+            <h3>冬季主题周开启：公共出行选题热度上升</h3>
+            <p>本期主题周新增“冬季公共出行”方向，投稿量较上月同期提升约三成，涉及公交准点、无障碍设施与站点照明等细分议题。</p>
+          </div>
+          <span class="more">查看解析</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-12-18</div>
+          <div>
+            <h3>评审观察：好的爆料主题，先讲事实再讲感受</h3>
+            <p>多位评委在复盘会上提到，能进入周榜的作品，往往在开头三句话内就交代清楚时间、地点与具体情况，让读者迅速判断价值。</p>
+          </div>
+          <span class="more">查看解析</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-12-11</div>
+          <div>
+            <h3>往期复盘：一条外卖小票是如何长大的</h3>
+            <p>作者最初只拍下一张小票，随后补充了同城三家门店的比价记录，最终形成一份可被反复引用的消费观察样本。</p>
+          </div>
+          <span class="more">查看解析</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026-12-04</div>
+          <div>
+            <h3>年度爆料人物评选启动，报名通道同步开放</h3>
+            <p>年度评选将综合创作者全年入选次数、读者反馈与作品完整度，评选结果将在次年一月公布，并在官网首页进行为期一个月的集中展示。</p>
+          </div>
+          <span class="more">查看解析</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band-light">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于报名、投稿与评审，创作者最常问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>参加51每日爆料主题大赛需要付费吗？</summary>
+          <p>不需要。大赛全程免费开放，任何完成实名信息登记的内容创作者均可投稿。平台不向参赛者收取报名费、评审费或任何形式的费用。</p>
+        </details>
+        <details>
+          <summary>一次投稿需要写多长？可以只提交图片吗？</summary>
+          <p>建议正文在 300 至 1500 字之间，图片、视频可作为补充材料。仅提交图片的作品需附至少 150 字的情况说明，写清时间、地点与发生的事实。</p>
+        </details>
+        <details>
+          <summary>如何知道自己是否入选？</summary>
+          <p>入选结果每周一在官网“赛事动态”中公示，同时通过报名时填写的联系方式发送提醒。未入选作品不公开，也不提供单篇评分查询。</p>
+        </details>
+        <details>
+          <summary>同一个选题可以重复投稿吗？</summary>
+          <p>可以，但需要不同的素材与角度。同一创作者在同一主题下重复提交高度相似的内容，评审时会被合并计入一次成绩。</p>
+        </details>
+        <details>
+          <summary>爆料内容需要注意什么边界？</summary>
+          <p>请勿提交涉及个人隐私、未经核实的指控或可能引发人身安全风险的内容。涉及具体单位与个人的表述，建议附上可核查的公开信息来源。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="band-alt">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <h2>加入 51每日爆料主题大赛，写下你发现的细节</h2>
+          <p>留下联系方式，赛事运营会在两个工作日内发送本期主题清单与投稿模板。你也可以直接点击右侧按钮，进入完整投稿表单。</p>
+          <form class="join-form" id="notifyForm" novalidate>
+            <input type="email" id="notifyEmail" placeholder="填写常用邮箱，接收每日主题" aria-label="邮箱">
+            <button type="submit" class="btn btn-primary">订阅主题清单</button>
+          </form>
+          <p class="join-msg" id="notifyMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div>
+          <button class="btn btn-ghost" id="openJoinBottom" style="width:100%;justify-content:center;">打开报名入口</button>
+          <p style="font-size:.86rem;color:#c8dfe6;margin-top:1rem;">已有 <strong style="color:#fff;">18,600+</strong> 位创作者通过本入口提交爆料作品，本期主题周正在进行中。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>51每日爆料主题大赛</h3>
+        <p style="font-size:.9rem;max-width:32em;">51每日爆料主题大赛是一个持续更新的主题征集与作品评选平台，以每日爆料主题为线索，连接内容创作者与真实的城市细节。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">大赛简介</a></li>
+          <li><a href="#topics">爆料选题</a></li>
+          <li><a href="#rules">参赛流程</a></li>
+          <li><a href="#news">赛事动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">报名入口</a></li>
+          <li><a href="#topics">本期主题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51每日爆料主题大赛 · 每日爆料主题持续征集中</span>
+      <span>主题征集 · 作品评选 · 创作者激励</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭报名窗口">×</button>
+    <h3 id="joinTitle">报名 51每日爆料主题大赛</h3>
+    <p>填写以下信息即可提交本期爆料作品，运营人员会在两个工作日内完成初审。</p>
+    <form id="joinForm" novalidate>
+      <label for="jName">创作者昵称</label>
+      <input type="text" id="jName" placeholder="例如：街角观察员" required>
+      <label for="jTopic">选择爆料选题</label>
+      <select id="jTopic" required>
+        <option value="">请选择一个选题方向</option>
+        <option>夜间菜市场的摊主，正在说些什么</option>
+        <option>外卖包装里的三笔隐藏费用</option>
+        <option>社区办事窗口，一次排队的时间账</option>
+        <option>旧物回收站的一天，成本与流程</option>
+        <option>公园晨练队的一天，从六点开始</option>
+        <option>健身房会员卡，合同里的关键行</option>
+      </select>
+      <label for="jDesc">素材说明</label>
+      <textarea id="jDesc" rows="4" placeholder="简述时间、地点、人物与关键细节"></textarea>
+      <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">提交作品</button>
+        <button type="button" class="btn" id="copyLink" style="border-color:var(--line);color:var(--ink-soft);">复制本页链接</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.getElementById('menuToggle'),nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=toggle.getAttribute('aria-expanded')==='true';
+    toggle.setAttribute('aria-expanded',String(!open));
+    nav.classList.toggle('open',!open);
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* topic filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#topicGrid .topic');
+  var search=document.getElementById('topicSearch');
+  var empty=document.getElementById('emptyMsg');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var catOk=currentCat==='all'||c.dataset.cat===currentCat;
+      var textOk=!q||c.dataset.key.toLowerCase().indexOf(q)>-1||c.querySelector('h3').textContent.toLowerCase().indexOf(q)>-1;
+      var show=catOk&&textOk;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    empty.hidden=visible!==0;
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      currentCat=ch.dataset.cat;applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.like,10);
+      var on=btn.classList.toggle('on');
+      btn.dataset.like=String(on?n+1:n-1);
+      btn.textContent='♥ '+(on?n+1:n-1);
+      showToast(on?'已为这个爆料选题点赞':'已取消点赞');
+    });
+  });
+
+  /* favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=!btn.classList.contains('on');
+      btn.classList.toggle('on',on);
+      btn.setAttribute('aria-pressed',String(on));
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'选题已加入收藏夹':'已移出收藏夹');
+    });
+  });
+
+  /* subscribe form */
+  var notify=document.getElementById('notifyForm'),msg=document.getElementById('notifyMsg');
+  notify.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('notifyEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.textContent='请填写正确的邮箱地址，例如 name@example.com。';return;
+    }
+    msg.textContent='订阅成功，本期主题清单将发送至 '+v+'。';
+    notify.reset();
+  });
+
+  /* modal */
+  var modal=document.getElementById('joinModal');
+  function openModal(){modal.classList.add('open');document.getElementById('jName').focus();}
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('openJoinTop').addEventListener('click',openModal);
+  document.getElementById('openJoinBottom').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  var joinForm=document.getElementById('joinForm');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('jName').value.trim();
+    var topic=document.getElementById('jTopic').value;
+    if(!name||!topic){showToast('请填写昵称并选择爆料选题');return;}
+    closeModal();
+    joinForm.reset();
+    showToast('作品已提交，感谢参与 51每日爆料主题大赛');
+  });
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(err){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){fallback();showToast('本页链接已复制');});
+    }else{fallback();showToast('本页链接已复制');}
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
